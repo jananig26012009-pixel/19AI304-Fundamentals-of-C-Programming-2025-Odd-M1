@@ -26,7 +26,27 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 100;          // Integer literal
+    float b = 25.5f;      // Float literal
+    char c = 'A';         // Character literal
+    char str[] = "Hello"; // String literal
+
+    printf("Integer literal: %d\n", a);
+    printf("Float literal: %.2f\n", b);
+    printf("Character literal: %c\n", c);
+    printf("String literal: %s\n", str);
+
+    return 0;
+}
+
 # Output:
+<img width="922" height="785" alt="image" src="https://github.com/user-attachments/assets/ecbd30ff-434f-4e17-83a1-21618bfbd5e7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +77,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+
+#include <stdio.h>
+
+#define PI 3.14
+
+int main()
+{
+    const int num = 100;
+
+    printf("Macro constant PI = %.2f\n", PI);
+    printf("Constant variable num = %d\n", num);
+
+    return 0;
+}
+
 # Output:
+<img width="1030" height="506" alt="image" src="https://github.com/user-attachments/assets/8777eae6-11de-453e-afc0-75acbbe4c4e3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +118,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+ 
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 12.5f;
+    double c = 123.456789;
+    char d = 'A';
+
+    printf("Integer value = %d\n", a);
+    printf("Float value = %.2f\n", b);
+    printf("Double value = %lf\n", c);
+    printf("Character value = %c\n", d);
+
+    return 0;
+}
+
 # Output:
+<img width="1022" height="646" alt="image" src="https://github.com/user-attachments/assets/744e3245-ab62-4bcc-a220-e4ed711218b9" />
+
 # Result: 
+Thus, the C program was successfully executed, and the values of different data types (int, float, double, and char) were displayed using printf().
+
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +179,48 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic Operations
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Remainder are not possible\n");
+    }
+
+    // Bitwise Operations
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << 1);
+    printf("Right Shift = %d\n", a >> 1);
+    printf("NOT of first number = %d\n", ~a);
+    printf("NOT of second number = %d\n", ~b);
+
+    return 0;
+}
+
 # Output:
+<img width="532" height="722" alt="image" src="https://github.com/user-attachments/assets/50404af2-bdc6-4afd-9007-a7e70db1cccf" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +265,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z') ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+          printf("Vowel") : printf("Consonant")) :
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit") :
+        printf("Special Symbol");
+
+    return 0;
+}
+
 # Output:
+<img width="1032" height="742" alt="Screenshot 2026-12-20 121907" src="https://github.com/user-attachments/assets/054148bf-caec-4cc3-bf41-65e484be429e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
